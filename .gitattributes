@@ -1,0 +1,4 @@
+# Текстовые файлы — LF во всех ОС, чтобы markdown и JSON выглядели одинаково
+* text=auto eol=lf
+*.png binary
+*.jpg binary
